@@ -1,10 +1,10 @@
 {
   "system": "macos",
-  "updatedAt": "2026-12-10T16:10:58Z",
+  "updatedAt": "2026-12-10T16:27:01Z",
   "details": {
     "osVersion": "macOS 27.3",
     "architecture": "arm64",
-    "uptime": "5 days,  2:22",
+    "uptime": "5 days,  2:38",
     "diskSpace": "17Gi used of 857Gi (5%)",
     "nginx": "Not detected"
   }
